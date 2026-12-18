@@ -21,13 +21,13 @@ const ACCENT_PRESETS_LIGHT = [
 
 function App() {
   const [theme, setTheme] = React.useState(() => {
-    return localStorage.getItem('alto-theme') || 'dark';
+    return localStorage.getItem('anentaa-retail-theme') || 'dark';
   });
   const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
 
   React.useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('alto-theme', theme);
+    localStorage.setItem('anentaa-retail-theme', theme);
   }, [theme]);
 
   // Apply accent + density tweaks as CSS vars

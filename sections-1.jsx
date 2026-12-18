@@ -12,10 +12,7 @@ function Navbar({ theme, onToggle }) {
       <div className="wrap nav-row">
        <a href="#" className="brand">
 
-  <img 
-    src="/Alto.ai.png" 
-    alt="Alto Retail Logo" 
-    className="h-2  object-contain" width = "100px" />
+  <span className="brand-word" aria-label="Anentaa.retail">Anentaa<span className="brand-accent">.retail</span></span>
     </a>
   
         <nav className="nav-links">
@@ -53,7 +50,7 @@ function Hero() {
             Revolutionizing retail with <em>intelligent automation</em>.
           </h1>
           <p className="lead">
-            Alto predicts demand, balances inventory across stores, and triggers AI-powered
+            Anentaa.retail predicts demand, balances inventory across stores, and triggers AI-powered
             stock reallocation — so you never overstock or miss a sale.
           </p>
           <div className="hero-ctas">
@@ -302,7 +299,7 @@ function ProblemStrip() {
   width="100%"
   height="500"
   src="https://player.vimeo.com/video/1109621598?h=f0afb8d117&autoplay=1&muted=1&loop=1&background=1"
-  title="Alto AI Video"
+  title="Anentaa.retail Video"
   frameBorder="0"
   allow="autoplay; fullscreen"
   allowFullScreen

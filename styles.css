@@ -193,6 +193,8 @@ h1, h2, h3, h4 {
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
 .brand-mute { color: var(--fg-mute); }
+.brand-word { font-size: 22px; font-weight: 700; letter-spacing: -0.03em; color: var(--fg); }
+.brand-accent { color: var(--accent); }
 
 .nav-links {
   display: flex;
@@ -1782,7 +1784,7 @@ button:disabled:hover { transform: none !important; }
   font-size: 15px;
   font-weight: 500;
 }
-.alto-slider {
+.anentaa-slider {
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
@@ -1792,7 +1794,7 @@ button:disabled:hover { transform: none !important; }
   outline: none;
   cursor: pointer;
 }
-.alto-slider::-webkit-slider-thumb {
+.anentaa-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
   width: 18px; height: 18px;
@@ -1803,8 +1805,8 @@ button:disabled:hover { transform: none !important; }
   cursor: grab;
   transition: transform var(--t-fast);
 }
-.alto-slider::-webkit-slider-thumb:active { cursor: grabbing; transform: scale(1.15); }
-.alto-slider::-moz-range-thumb {
+.anentaa-slider::-webkit-slider-thumb:active { cursor: grabbing; transform: scale(1.15); }
+.anentaa-slider::-moz-range-thumb {
   width: 18px; height: 18px;
   border-radius: 50%;
   background: var(--accent);

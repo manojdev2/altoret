@@ -43,7 +43,7 @@ function InTheField() {
       <div className="wrap">
         <div className="section-head">
           <span className="eyebrow">In the field</span>
-          <h2 className="section-title">Where Alto runs.</h2>
+          <h2 className="section-title">Where Anentaa.retail runs.</h2>
           <p className="section-sub">
             From distribution centers to shop floors — intelligence wired into every link
             of the retail chain.

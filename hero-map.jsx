@@ -2,7 +2,7 @@
 // Real-tile map of the 6 pilot stores, with health-coded pins and an
 // animated dashed transfer route between source and destination.
 
-// City lat/lng for Alto's 6 pilot stores
+// City lat/lng for Anentaa.retail's 6 pilot stores
 const CITY_GEO = {
   'Helios Mart':       { lat: 13.0827, lng: 80.2707, label: 'Chennai' },     // CHN
   'Voltavera':         { lat: 12.9716, lng: 77.5946, label: 'Bangalore' },   // BLR

@@ -36,7 +36,7 @@ function UseCase() {
             Track every product.<br />From source to doorstep.
           </h2>
           <p className="section-sub">
-            Alto assigns a unique digital tag — <strong style={{color:'var(--fg)'}}>AuraTag</strong> —
+            Anentaa.retail assigns a unique digital tag — <strong style={{color:'var(--fg)'}}>AuraTag</strong> —
             to every product the moment it's sourced. Customers and store managers get real-time
             status updates with AI-generated notifications for any delays.
           </p>
@@ -319,7 +319,7 @@ function CTABanner() {
       <div className="wrap">
         <div className="cta-banner">
           <h2>Ready to stop leaving money on the shelf?</h2>
-          <p>Join retail teams using Alto to automate reallocation and unlock hidden profit.</p>
+          <p>Join retail teams using Anentaa.retail to automate reallocation and unlock hidden profit.</p>
           <button className="btn">Request Early Access <Icon.Arrow /></button>
         </div>
       </div>
@@ -356,7 +356,7 @@ function Footer() {
           </div>
         </div>
         <div className="foot-bottom">
-          <span>© 2025 ALTO.ai · ALL RIGHTS RESERVED</span>
+          <span>© 2025 ANENTAA.RETAIL · ALL RIGHTS RESERVED</span>
           <span>v2.6.0 · CHENNAI / BANGALORE</span>
         </div>
       </div>

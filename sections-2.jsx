@@ -87,7 +87,7 @@ function FeatureBalancing() {
         <span className="pill data"><span className="ico"></span>FEATURE · 01 · INTERACTIVE</span>
         <h2>Overstock & Understock Balancing.</h2>
         <p>
-          Alto identifies stores with excess stock and those facing shortages — then
+          Anentaa.retail identifies stores with excess stock and those facing shortages — then
           automatically recommends the right reallocation to balance supply across your network.
         </p>
         <ul className="feature-bullets">
@@ -272,7 +272,7 @@ function FeatureAIReco() {
               step="5"
               value={units}
               onChange={(e) => { setExecuted(false); setUnits(parseInt(e.target.value, 10)); }}
-              className="alto-slider"
+              className="anentaa-slider"
             />
             <div className="slider-scale">
               <span>10</span>
