@@ -21,7 +21,7 @@ const ACCENT_PRESETS_LIGHT = [
 
 function App() {
   const [theme, setTheme] = React.useState(() => {
-    return localStorage.getItem('anentaa-retail-theme') || 'dark';
+    return localStorage.getItem('anentaa-retail-theme') || 'light';
   });
   const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
 
